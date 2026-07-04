@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>My Orders — ShopEase</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">Shop<span>Ease</span></a>
+    <nav class="nav-links" id="auth-area">
+      <a href="cart.html" class="cart-link">
+        Cart
+        <span class="cart-badge" id="cart-badge" style="display:none;"></span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+    <h2 class="section-title">My Orders</h2>
+    <div id="orders-wrap">
+      <p class="loading">Loading orders...</p>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    ShopEase — a demo project built for the CodeAlpha Full Stack Development Internship (Task 1).
+  </div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/orders.js"></script>
+</body>
+</html>

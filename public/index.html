@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ShopEase — Simple, honest online store</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">Shop<span>Ease</span></a>
+    <form class="search-box" id="search-form">
+      <input type="text" id="search-input" placeholder="Search products..." />
+      <button type="submit">Search</button>
+    </form>
+    <nav class="nav-links" id="auth-area">
+      <a href="cart.html" class="cart-link">
+        Cart
+        <span class="cart-badge" id="cart-badge" style="display:none;"></span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Everyday essentials, thoughtfully chosen.</h1>
+    <p>Quality products at fair prices, delivered to your door. Browse the collection below.</p>
+  </div>
+</section>
+
+<main class="section">
+  <div class="container">
+    <h2 class="section-title">Our Products</h2>
+    <div class="filters" id="filters"></div>
+    <div id="product-grid" class="product-grid">
+      <p class="loading">Loading products...</p>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    ShopEase — a demo project built for the CodeAlpha Full Stack Development Internship (Task 1).
+  </div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
